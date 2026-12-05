@@ -25,6 +25,8 @@ https://docs.google.com/document/d/1ms8ovwWcb1dTRgAjilfISpnSTy8yPO_m2SWJwLhE6II/
 ## How to install/run/use this project.
 ### CMake on Windows
 
+To download a prebuilt copy, go to **Actions > CMake on Windows**, open a successful run, and download `windows-x64` (64-bit) or `windows-Win32` (32-bit) under **Artifacts**. Extract the archive and run the executable from its `Release` folder, keeping the SDL DLLs and `resources` folder next to it.
+
 Install Visual Studio 2022 with the **Desktop development with C++** workload (including a Windows SDK) and CMake 3.21 or newer. From the repository root in PowerShell:
 
 ```powershell
